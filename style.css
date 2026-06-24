@@ -1,0 +1,72 @@
+tr[class="read"]{
+background-image: linear-gradient(lightgreen, white);
+}
+
+tr[class="to-read"]{
+background-image: linear-gradient(lightyellow, white);
+}
+
+tr[class="in-progress"]{
+background-image: linear-gradient(lightblue, white);
+}
+
+/* All span display */
+
+span{
+display: inline-block;
+}
+
+/* Status styles */
+
+tr[class="to-read"] span[class="status"]{
+border: 1px solid orange;
+background-image: linear-gradient(orange, white);
+}
+
+tr[class="read"] span[class="status"]{
+border: 1px solid green;
+background-image: linear-gradient(green, white);
+}
+
+tr[class="in-progress"] span[class="status"]{
+border: 1px solid blue;
+background-image: linear-gradient(blue, white);
+}
+
+/* Status and rate size */
+
+span[class="status"],
+span[class^="rate"]{
+height: 20px;
+width: 90px;
+padding: 5px;
+}
+
+/* Rating circles */
+
+span[class^="rate"] > span{
+border: 1px solid black;
+border-radius: 50%;
+margin: 3px;
+height: 15px;
+width: 15px;
+background-color: lightgray;
+}
+
+/* ONE rating */
+
+span[class~="one"] span:first-child{
+background-image: linear-gradient(gold, orange);
+}
+
+/* TWO rating */
+
+span[class~="two"] span:nth-child(-n+2){
+background-image: linear-gradient(gold, orange);
+}
+
+/* THREE rating */
+
+span[class~="three"] span{
+background-image: linear-gradient(gold, orange);
+}
